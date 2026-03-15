@@ -1,0 +1,14 @@
+package com.sugarfit.dto;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+
+@Data
+@AllArgsConstructor
+public class ExampleResponse {
+
+    private String status;
+
+    private String requestId;
+
+}
